@@ -1,0 +1,6 @@
+{
+  "name": "AES QR SECURITY",
+  "description": "Hệ thống mã hóa và giải mã thông điệp qua mã QR bằng thuật toán AES-256-GCM và PBKDF2-HMAC-SHA256 trực tiếp trên trình duyệt.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
